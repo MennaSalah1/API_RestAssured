@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DogAPI Test Suite" parallel="false">
+
+    <test name="Dog API ">
+        <classes>
+            <class name="DOG_API.Tests.ListAllBreeds"/>
+            <class name="DOG_API.Tests.RandomImage"/>
+            <class name="DOG_API.Tests.BySubBreed"/>
+            <class name="DOG_API.Tests.ByBreed"/>
+            <class name="DOG_API.Tests.BrowseBreedList"/>
+
+        </classes>
+    </test>
+
+</suite>
